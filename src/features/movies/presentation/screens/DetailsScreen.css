@@ -1,0 +1,270 @@
+:root {
+    --color-app-bar: #1F1F1F;
+    --color-banner: #7A6E66;
+    --color-bg-body: #FFFFFF;
+    --color-text-primary: #000000;
+    --color-text-secondary: #757575;
+    --color-text-white: #FFFFFF;
+    --spacing-unit: 16px;
+}
+
+.details-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: var(--color-bg-body);
+    font-family: 'Roboto', sans-serif;
+    /* Fallback */
+}
+
+/* 1. Top App Bar */
+.app-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 56px;
+    background-color: var(--color-app-bar);
+    color: var(--color-text-white);
+    padding: 0 var(--spacing-unit);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.app-bar-title {
+    font-size: 20px;
+    font-weight: 500;
+    margin: 0;
+    flex: 1;
+    margin-left: 32px;
+    /* Visual balance */
+}
+
+.icon-button {
+    background: none;
+    border: none;
+    color: inherit;
+    padding: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Scrollable Body */
+.scrollable-content {
+    flex: 1;
+    overflow-y: auto;
+}
+
+/* 2. Banner */
+.movie-banner {
+    background-color: var(--color-banner);
+    padding: var(--spacing-unit);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.banner-title {
+    font-size: 26px;
+    /* ~24-28sp */
+    color: var(--color-text-white);
+    margin: 0;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+/* Content Body */
+.content-body {
+    padding-bottom: 32px;
+}
+
+/* 3. Meta Row (Poster + Info) */
+.meta-row {
+    display: flex;
+    padding: var(--spacing-unit);
+    gap: var(--spacing-unit);
+}
+
+.poster-container {
+    width: 130px;
+    flex-shrink: 0;
+    border-radius: 4px;
+    overflow: hidden;
+    background: #e0e0e0;
+    aspect-ratio: 2/3;
+    /* Ensure poster dictates height if needed, but min-height helpful */
+}
+
+.meta-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+    min-height: 195px;
+    /* Match approx poster height */
+}
+
+.meta-header {
+    display: flex;
+    flex-direction: column;
+}
+
+.meta-year {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--color-text-primary);
+    margin-bottom: 4px;
+}
+
+.meta-duration {
+    font-size: 16px;
+    font-style: italic;
+    color: var(--color-text-secondary);
+}
+
+.meta-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    /* Gap between rating and button */
+    margin-top: 16px;
+    /* Larger gap from duration section */
+}
+
+/* 4. Rating */
+.rating-text {
+    font-size: 19px;
+    font-weight: bold;
+    color: var(--color-text-primary);
+}
+
+/* 5. CTA Button */
+.cta-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    width: 100%;
+    margin: 0;
+    background-color: #7A6E66;
+    color: var(--color-text-white);
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.1);
+    white-space: nowrap;
+}
+
+.cta-button:active {
+    background-color: #695e57;
+}
+
+/* 6. Synopsis */
+.synopsis-text {
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--color-text-secondary);
+    /* Gray text */
+    margin: var(--spacing-unit);
+    margin-top: 0;
+}
+
+/* 7. Trailers */
+.trailers-section {
+    margin-top: 8px;
+}
+
+.trailers-header {
+    font-size: 14px;
+    font-weight: bold;
+    color: #9e9e9e;
+    margin: 0 var(--spacing-unit);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 8px;
+}
+
+.trailers-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 var(--spacing-unit);
+}
+
+.trailer-card {
+    display: flex;
+    align-items: center;
+    background-color: #f5f5f5;
+    /* Light gray */
+    padding: 12px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.play-icon {
+    margin-right: 16px;
+    font-size: 14px;
+    color: #424242;
+}
+
+.trailer-label {
+    font-size: 16px;
+    font-weight: 500;
+    color: #424242;
+}
+
+/* Video Modal */
+.video-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.9);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.video-modal-content {
+    width: 100%;
+    max-width: 800px;
+    aspect-ratio: 16/9;
+    background: #000;
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.close-modal-button {
+    position: absolute;
+    top: -40px;
+    right: 0;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+/* Responsive constraints */
+@media (min-width: 600px) {
+
+    /* Center content on larger screens to mimic mobile view roughly or expand it */
+    .details-container {
+        max-width: 480px;
+        margin: 0 auto;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    }
+}

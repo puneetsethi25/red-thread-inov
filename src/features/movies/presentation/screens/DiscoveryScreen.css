@@ -1,0 +1,25 @@
+.discovery-container {
+    padding: 16px;
+}
+
+.discovery-header {
+    margin-bottom: 24px;
+}
+
+.discovery-grid {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+@media (min-width: 600px) {
+    .discovery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 900px) {
+    .discovery-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
