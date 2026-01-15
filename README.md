@@ -11,6 +11,14 @@ A mobile-first React + TypeScript application that lets you discover popular mov
 - **State Preservation**: seamlessly preserves your scroll position and loaded list when navigating back from details.
 - **Clean Architecture**: Built with MVVM and strict separation of concerns (Data, Domain, Presentation).
 
+## Screenshots
+
+![Home Screen](./screenshots/list-page.png)
+![Pagination](./screenshots/loadmore.png)
+![Details Screen](./screenshots/detail.png)
+![Trailers](./screenshots/trailer.png)
+
+
 ## Prerequisites
 
 - **Node.js**: v18 or higher recommended.
